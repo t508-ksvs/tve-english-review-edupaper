@@ -1,12 +1,13 @@
 ﻿# 統測英文重點複習講義｜EduPaper 大屏 × 手機雙棲好讀版
 
 - **線上正式網址（`main` 自動發布）**：https://t508-ksvs.github.io/tve-english-review-edupaper/
-- **版本集中 Repo**：https://github.com/t508-ksvs/tve-english-review-edupaper
+- **公開網頁 Repo（僅放 HTML 網頁，不公開 Word 檔案）**：https://github.com/t508-ksvs/tve-english-review-edupaper
+- **私人真本與腳本 Repo（Private 歸檔歷代 5 份去識別化 Word＋產生器腳本）**：https://github.com/t508-ksvs/tve-english-review-docs-private （本機：`D:\acer張老師website\tve-english-review-docs-private`）
 - **Word 內容真本**：`D:\教材編寫\統測複習講義\自編_統測重點20250423_重新排版_大綱索引版_v4.docx`
 - **產生器腳本**：`D:\教材編寫\統測複習講義\work\build_edupaper_html.py`
 - **既有舊版網址（凍結存查，完整保留未動）**：https://t508-ksvs.github.io/aimix-screen-handout-html/exam-review/
 
-> 請以 Word 真本更新內容後重新由腳本產出 HTML，勿直接手改 `index.html`。
+> 本專案採「**雙 Repo 分工**」（不依賴教育版付費功能）：公開 Repo 僅供發布學生端網頁；所有歷代 Word 真本與腳本均私密存放於 `tve-english-review-docs-private`。請以 Word 真本更新內容後重新由腳本產出 HTML，勿直接手改 `index.html`。
 
 ---
 
